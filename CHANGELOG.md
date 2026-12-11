@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-08)
+## Unreleased (2026-12-11)
 
 <section class="commits">
 
@@ -12,6 +12,8 @@
 
 <details>
 
+-   [`92318cc`](https://github.com/stdlib-js/stdlib/commit/92318cc16112b019467c64e778e988a827884a34) - **docs:** update namespace table of contents [(#17336)](https://github.com/stdlib-js/stdlib/pull/17336) _(by stdlib-bot)_
+-   [`85509d6`](https://github.com/stdlib-js/stdlib/commit/85509d62074b8044a71be25c6776efe248bc4052) - **docs:** clean-up [(#12473)](https://github.com/stdlib-js/stdlib/pull/12473) _(by Philipp Burckhardt)_
 -   [`34bf00b`](https://github.com/stdlib-js/stdlib/commit/34bf00b30316178349622f2667bd3cb35eb9296b) - **docs:** add links [(#12844)](https://github.com/stdlib-js/stdlib/pull/12844) _(by Philipp Burckhardt)_
 -   [`406283c`](https://github.com/stdlib-js/stdlib/commit/406283c617ba87f829388e0dafb12caf15ba72db) - **docs:** update `math/iter/special` TypeScript declarations [(#12590)](https://github.com/stdlib-js/stdlib/pull/12590) _(by stdlib-bot)_
 -   [`2ef6b64`](https://github.com/stdlib-js/stdlib/commit/2ef6b64a00646808c45bd211bb421a52eabd0a41) - **docs:** fix TSDoc issues in several `math/iter` declarations [(#12462)](https://github.com/stdlib-js/stdlib/pull/12462) _(by Philipp Burckhardt, Athan Reines)_
