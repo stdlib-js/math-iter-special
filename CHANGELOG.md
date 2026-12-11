@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`f8cf827`](https://github.com/stdlib-js/stdlib/commit/f8cf8277cee3ed114cdd4827d13c905949ad2c79) - **docs:** update description [(#17330)](https://github.com/stdlib-js/stdlib/pull/17330) _(by stdlib-bot)_
 -   [`92318cc`](https://github.com/stdlib-js/stdlib/commit/92318cc16112b019467c64e778e988a827884a34) - **docs:** update namespace table of contents [(#17336)](https://github.com/stdlib-js/stdlib/pull/17336) _(by stdlib-bot)_
 -   [`85509d6`](https://github.com/stdlib-js/stdlib/commit/85509d62074b8044a71be25c6776efe248bc4052) - **docs:** clean-up [(#12473)](https://github.com/stdlib-js/stdlib/pull/12473) _(by Philipp Burckhardt)_
 -   [`34bf00b`](https://github.com/stdlib-js/stdlib/commit/34bf00b30316178349622f2667bd3cb35eb9296b) - **docs:** add links [(#12844)](https://github.com/stdlib-js/stdlib/pull/12844) _(by Philipp Burckhardt)_
